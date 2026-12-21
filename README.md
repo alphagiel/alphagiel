@@ -1,25 +1,19 @@
-<div align="center">
+<h1 align="center">Gel</h1>
 
-# Gel
+<p align="center">
+<b>Turning ideas into working product.</b><br>
+Maintainer of toolmakers.dev. Founder of Clued In.
+</p>
 
-</div>
+<p align="center">
+<a href="https://toolmakers.dev">toolmakers.dev</a> · <a href="https://www.cluedinreads.com">Clued In</a> · <a href="https://github.com/alphagiel/manage-ai">manage-ai</a> · <a href="https://github.com/alphagiel/video-repro">video-repro</a> · <a href="https://github.com/alphagiel/sherpa">sherpa</a>
+</p>
 
----
+I build small tools for developers and write code with AI agents every day. Always learning, always building.
 
-<div align="center">
+**[manage-ai](https://github.com/alphagiel/manage-ai)** · Your AI has been taking notes on you. See, clean up and manage what Claude Code, Codex, Copilot and Cursor saved on your machine. Runs 100% locally.
 
-**Turning ideas into working product.**
-Always learning, always building.
-
-</div>
-
-Maintainer of [toolmakers.dev](https://toolmakers.dev) and founder of [Clued In](https://www.cluedinreads.com).
-
-I build small tools for developers and write code with AI agents every day.
-
-[**manage-ai**](https://github.com/alphagiel/manage-ai) · Your AI has been taking notes on you. See, clean up and manage what Claude Code, Codex, Copilot and Cursor saved on your machine. Runs 100% locally.
-
-[**video-repro**](https://github.com/alphagiel/video-repro) · Drop in a QA bug recording. Get back step-by-step repro steps with timestamps and screenshots.
+**[video-repro](https://github.com/alphagiel/video-repro)** · Drop in a QA bug recording. Get back step-by-step repro steps with timestamps and screenshots.
 
 ## The tools
 
