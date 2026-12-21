@@ -13,6 +13,8 @@ Always learning, always building.
 
 </div>
 
+Maintainer of [toolmakers.dev](https://toolmakers.dev) and founder of [Clued In](https://www.cluedinreads.com).
+
 I build small tools for developers and write code with AI agents every day.
 
 [**manage-ai**](https://github.com/alphagiel/manage-ai) · Your AI has been taking notes on you. See, clean up and manage what Claude Code, Codex, Copilot and Cursor saved on your machine. Runs 100% locally.
