@@ -9,7 +9,7 @@ Maintainer of toolmakers.dev. Founder of Clued In.
 <a href="https://toolmakers.dev">toolmakers.dev</a> · <a href="https://www.cluedinreads.com">Clued In</a> · <a href="https://www.npmjs.com/~alphagiel">npm</a> · <a href="https://www.npmjs.com/package/myworkjournal">myworkjournal</a> · <a href="https://www.npmjs.com/package/ask-terminal">ask-terminal</a> · <a href="https://www.npmjs.com/package/manage-ai">manage-ai</a> · <a href="https://www.npmjs.com/package/video-repro">video-repro</a> · <a href="https://www.npmjs.com/package/talk-to-type">talk-to-type</a>
 </p>
 
-I build small tools for developers and write code with AI agents every day. Always learning, always building.
+I love solving the real, practical problems developers face in their everyday workflows. Always learning, always building.
 
 ## Work
 
