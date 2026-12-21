@@ -11,9 +11,11 @@ Maintainer of toolmakers.dev. Founder of Clued In.
 
 I build small tools for developers and write code with AI agents every day. Always learning, always building.
 
-**[manage-ai](https://github.com/alphagiel/manage-ai)** · Your AI has been taking notes on you. See, clean up and manage what Claude Code, Codex, Copilot and Cursor saved on your machine. Runs 100% locally.
+## Work
 
-**[video-repro](https://github.com/alphagiel/video-repro)** · Drop in a QA bug recording. Get back step-by-step repro steps with timestamps and screenshots.
+- **2018 to now:** Software Engineer at Beroe Inc.
+- **2017 to 2020:** Freelance full-stack developer.
+- **2010 to 2017:** Director of Training and Development Operations at METIS TPS. Ran training for over 3,000 gaming specialists.
 
 ## On npm
 
