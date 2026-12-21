@@ -38,4 +38,8 @@ Five packages published at [npmjs.com/~alphagiel](https://www.npmjs.com/~alphagi
 
 ## Now
 
-Making screenshot naming easier. Next up: more free, local-first tools.
+**Community.** I maintain [toolmakers.dev](https://toolmakers.dev), a home for passionate builders who take on hard problems and build solutions that meet real needs.
+
+**Education.** My third grader's struggles with reading comprehension inspired me to found Clued In to solve this challenge. I'm researching the most effective learning techniques for children and applying recent advances in AI to make strong reading support available to every family. Learn more at [cluedinreads.com](https://www.cluedinreads.com).
+
+**Collaboration.** I'm open to partnering with educators, researchers, and builders who share this goal.
