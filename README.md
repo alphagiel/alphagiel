@@ -27,7 +27,6 @@ I build small tools for developers and write code with AI agents every day.
 - [**div-inspector**](https://github.com/alphagiel/div-inspector): hover to highlight elements, ask a local AI for CSS fixes
 - [**talk-to-type**](https://github.com/alphagiel/talk-to-type): hold a key, talk, and it types for you
 - [**ask-terminal**](https://github.com/alphagiel/ask-terminal): use the terminal in plain English, local and free
-- [**earshot**](https://github.com/alphagiel/earshot): sound effects for coding agents, no audio model needed
 - [**mykb**](https://github.com/alphagiel/mykb): a RAG knowledge base
 - [**photo-effects**](https://github.com/alphagiel/photo-effects): a free GIF maker, always free
 
