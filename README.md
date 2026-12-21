@@ -11,6 +11,23 @@ Maintainer of toolmakers.dev. Founder of Clued In.
 
 I love solving the real, practical problems developers face in their everyday workflows. Always learning, always building.
 
+## Currently exploring
+
+I'm researching the best ways to help young readers build reading comprehension skills from K-8. I'm looking at how technology can support what teachers do in school, so children can keep practicing at home, and how AI can fit in.
+
+**What I'm reading**
+- [Improving Reading Comprehension in Kindergarten Through 3rd Grade](https://ies.ed.gov/ncee/wwc/practiceguide/14): the What Works Clearinghouse practice guide, with free family activities
+- [Providing Reading Interventions for Grades 4-9](https://ies.ed.gov/ncee/rel/reading-intervention-grades-6-8/intro): IES guidance for struggling readers
+- [Stanford SCALE trial of an AI reading tutor](https://nssa.stanford.edu/news/even-human-help-kids-need-motivation-use-ai-tutors-question-what): kids used it far less than planned
+- [Boston University study of Amira, human tutors, and regular class](https://www.bu.edu/hic/eval-amira-study/): results still pending
+- [Education Week on AI tutors in early reading](https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11): the evidence isn't conclusive yet
+
+**What others are building**
+- Amira Learning: AI reading help for PreK-8
+- Lexia Core5: a K-5 reading program
+- ReadWorks: short readings with comprehension questions
+- Epic!: a digital library for kids with quizzes
+
 ## Work
 
 - **2018 to now:** Software Engineer at Beroe Inc.
