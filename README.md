@@ -16,7 +16,7 @@ I love solving the real, practical problems developers face in their everyday wo
 I'm researching the best ways to help young readers build reading comprehension skills from K-8. I'm looking at how technology can support what teachers do in school, so children can keep practicing at home, and how AI can fit in.
 
 **What I'm reading**
-- [Improving Reading Comprehension in Kindergarten Through 3rd Grade](https://ies.ed.gov/ncee/wwc/practiceguide/14): the What Works Clearinghouse practice guide, with free family activities
+- [Improving Reading Comprehension in Kindergarten Through 3rd Grade](https://ies.ed.gov/ncee/wwc/practiceguide/14): the What Works Clearinghouse practice guide, with free family activities. [Page 23](https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/readingcomp_pg_092810.pdf#page=23) covers teaching kids how a text is organized
 - [Providing Reading Interventions for Grades 4-9](https://ies.ed.gov/ncee/rel/reading-intervention-grades-6-8/intro): IES guidance for struggling readers
 - [Stanford SCALE trial of an AI reading tutor](https://nssa.stanford.edu/news/even-human-help-kids-need-motivation-use-ai-tutors-question-what): kids used it far less than planned
 - [Boston University study of Amira, human tutors, and regular class](https://www.bu.edu/hic/eval-amira-study/): results still pending
