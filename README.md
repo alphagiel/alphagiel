@@ -11,7 +11,7 @@ Maintainer of toolmakers.dev. Founder of Clued In.
 
 I love solving the real, practical problems developers face in their everyday workflows. Always learning, always building.
 
-## Currently exploring
+## Research
 
 I'm researching the best ways to help young readers build reading comprehension skills from K-8. I'm looking at how technology can support what teachers do in school, so children can keep practicing at home, and how AI can fit in.
 
