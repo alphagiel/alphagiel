@@ -22,6 +22,19 @@ I'm researching the best ways to help young readers build reading comprehension 
 - [Boston University study of Amira, human tutors, and regular class](https://www.bu.edu/hic/eval-amira-study/): results still pending
 - [Education Week on AI tutors in early reading](https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11): the evidence isn't conclusive yet
 
+*Predicting*
+- [Predicting activity](https://ies.ed.gov/ncee/rel/reading-comprehension-k-3/pdf/FCA_Predicting.pdf): a federal classroom activity, including checking the guess after reading
+- [Shanahan on how much strategy teaching](https://www.readingrockets.org/blogs/shanahan-on-literacy/how-much-comprehension-strategy-instruction): telling kids to "make a prediction" isn't enough
+- [Study on being proven wrong](https://onlinelibrary.wiley.com/doi/10.1111/desc.12916): wrong guesses can help kids learn, with support
+
+*Strategies, inference, and AI*
+- [Shanahan on skills vs. strategies](https://www.shanahanonliteracy.com/blog/comprehension-skills-or-strategies-is-there-a-difference-and-does-it-matter)
+- [Shanahan on AI and comprehension](https://www.shanahanonliteracy.com/blog/ai-and-the-teaching-of-reading-comprehension-part-2)
+- [Shanahan on teaching inferencing](https://www.shanahanonliteracy.com/blog/what-does-it-take-to-teach-inferencing)
+
+*Standards*
+- [North Carolina English Language Arts standards](https://www.dpi.nc.gov/districts-schools/classroom-resources/office-teaching-and-learning/standard-course-study/english-language-arts/standard-course-study-supporting-resources)
+
 **What others are building**
 - Amira Learning: AI reading help for PreK-8
 - Lexia Core5: a K-5 reading program
